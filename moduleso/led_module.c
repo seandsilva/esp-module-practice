@@ -9,5 +9,8 @@ void led_init() {
 void led_toggle() {
     // Toggle the LED state (placeholder)
     printf("LED toggled.\n");
+    for(int i = 0; i < 1000000; i++); // Simulate delay     
+
+    
 }
 
